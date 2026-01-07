@@ -1,0 +1,49 @@
+{
+  "name": "simple-todo-explorer",
+  "displayName": "Simple TODO Explorer",
+  "description": "A very small VS Code extension that scans the current workspace for TODO comments and shows them in a dedicated tree view.",
+  "version": "0.0.1",
+  "publisher": "your-name-here",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onView:todoExplorerView",
+    "onCommand:todoExplorer.refresh"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "todoExplorer.refresh",
+        "title": "TODO Explorer: Refresh",
+        "category": "TODO Explorer"
+      }
+    ],
+    "views": {
+      "explorer": [
+        {
+          "id": "todoExplorerView",
+          "name": "TODO Explorer"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "lint": "echo \"No linter configured\"",
+    "test": "echo \"No tests configured\""
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.80.0",
+    "typescript": "^5.0.0"
+  }
+}
+
+

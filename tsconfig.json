@@ -1,0 +1,29 @@
+{
+  // TypeScript compiler configuration for this VS Code extension project.
+  // This controls how .ts files in the "src" folder are compiled into JavaScript.
+  "compilerOptions": {
+    // We target a modern version of JavaScript that VS Code's Node runtime supports.
+    "target": "ES2020",
+    // VS Code extensions run in a CommonJS environment.
+    "module": "commonjs",
+    // Place compiled JavaScript files in the "out" folder.
+    "outDir": "out",
+    // Generate source maps so you can debug the original TypeScript code.
+    "sourceMap": true,
+    // Enable strict type-checking for safer code.
+    "strict": true,
+    // Resolve modules the same way Node.js does.
+    "moduleResolution": "node",
+    // These libs give us modern JS and the VS Code extension host's APIs.
+    "lib": ["ES2020"],
+    // Let TypeScript know what environments / global types to expect.
+    "types": ["node", "vscode"],
+    // Allow default imports from CommonJS-style modules.
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true
+  },
+  "include": ["src"]
+}
+
+

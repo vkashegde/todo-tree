@@ -1,0 +1,9 @@
+# Node / TypeScript / VS Code extension typical ignores
+node_modules/
+out/
+.vscode/
+.vscode-test/
+*.vsix
+package-lock.json
+
+

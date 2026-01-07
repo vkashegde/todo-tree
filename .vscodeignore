@@ -1,0 +1,11 @@
+# Files and folders that should NOT be included when packaging the extension.
+# This keeps the VSIX small and avoids shipping development-only files.
+.vscode/**
+.git/**
+node_modules/**
+src/**
+out/test/**
+.vscode-test/**
+**/*.map
+
+
